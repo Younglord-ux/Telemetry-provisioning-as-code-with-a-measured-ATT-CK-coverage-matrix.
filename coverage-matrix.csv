@@ -1,0 +1,1 @@
+technique_id,technique_name,platform,test_scenario,expected_telemetry,audit_source,observed_locally,filebeat_received,elasticsearch_found,kibana_investigated,coverage_status,evidence_reference,notes
