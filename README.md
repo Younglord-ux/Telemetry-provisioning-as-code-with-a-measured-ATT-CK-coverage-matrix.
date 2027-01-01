@@ -1,0 +1,2 @@
+# Telemetry-provisioning-as-code-with-a-measured-ATT-CK-coverage-matrix.
+A reproducible, code-driven Blue Team telemetry lab. Use Ansible to configure Linux auditd, explore security events in Elasticsearch and Kibana, and measure telemetry coverage across 20 MITRE ATT&amp;CK techniques. Includes a coverage matrix, evidence pack, and gap report—all designed to run locally with one Linux VM and Docker.
